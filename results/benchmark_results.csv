@@ -1,0 +1,7 @@
+system,batch_size,avg_latency_ms,avg_gas,tps,failure_rate_pct
+Centralized_SQLite,10,0.01,0,84530.85,0
+Centralized_SQLite,25,0.007,0,138580.93,0
+Centralized_SQLite,50,0.006,0,146584.58,0
+SmartContract_Hardhat,10,13.431,167141,74.45,0
+SmartContract_Hardhat,25,12.23,150041,55.89,40
+SmartContract_Hardhat,50,12.86,150041,48.56,50
