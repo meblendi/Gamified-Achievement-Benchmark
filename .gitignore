@@ -1,0 +1,41 @@
+
+# Node.js dependencies
+node_modules/
+
+# Hardhat generated files
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
